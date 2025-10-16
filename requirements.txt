@@ -1,0 +1,7 @@
+# data manipulation
+numpy
+pandas
+
+# data visualization
+matplotlib
+seaborn

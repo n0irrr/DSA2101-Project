@@ -5,3 +5,4 @@ pandas
 # data visualization
 matplotlib
 seaborn
+geopandas

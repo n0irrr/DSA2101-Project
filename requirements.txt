@@ -5,4 +5,7 @@ pandas
 # data visualization
 matplotlib
 seaborn
-geopandas
+plotly
+
+# misc
+country-converter
